@@ -51,9 +51,4 @@ Características del dataset:
 - LDA presentó el mejor desempeño en este conjunto de datos.
 - Ambos modelos clasificaron correctamente la mayoría de las muestras del Wine Dataset.
 
----
 
-## Autor
-
-Junior Franco
-Universidad de Guayaquil
