@@ -1,0 +1,2 @@
+# U4_S14-Tarea-An-lisis-Discriminante-LDA-y-QDA-
+Tarea Junior Franco Vera
